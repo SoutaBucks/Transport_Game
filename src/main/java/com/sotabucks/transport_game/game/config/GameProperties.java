@@ -1,5 +1,7 @@
 package com.sotabucks.transport_game.game.config;
 
+import com.sotabucks.transport_game.game.domain.Country;
+import com.sotabucks.transport_game.game.domain.GameSpeed;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotEmpty;
 import jakarta.validation.constraints.NotNull;
@@ -28,11 +30,11 @@ import java.util.Set;
 public record GameProperties (
   @NotNull LocalDate startDate,
   @NotNull Duration tickLength,
-  //@NotNull Country defaultCountry,
+  @NotNull Country defaultCountry,
   Long masterSeed,
-  //@NotEmpty Map<GameSpeed, Duration> realTimePerGameMinute,
-  @NotNull @Valid DemandFactor demandFactor) {
-  //@NotEmpty Map<Country, Set<LocalDate>> holidays) {
+  @NotEmpty Map<GameSpeed, Duration> realTimePerGameMinute,
+  @NotNull @Valid DemandFactor demandFactor,
+  @NotEmpty Map<Country, Set<LocalDate>> holidays) {
 
   /**
    * 요일 계수, 지구의 하루 승객에 곱한다
