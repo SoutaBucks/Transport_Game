@@ -23,7 +23,8 @@ public class GameConfig {
     return new GameClock(gameProperties.startDate(), gameProperties.defaultCountry());
   }
 
-  /** 마스터 시드로 만든 난수 생성기.
+  /**
+   * 마스터 시드로 만든 난수 생성기.
    * 모든 확률은 이 Bean 하나에서만 뽑는다
    */
   @Bean
