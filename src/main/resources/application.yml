@@ -16,8 +16,7 @@ game:
   # 요일 계수: 지구의 하루 승객에 곱한다
   demand-factor:
     weekday: 1.0
-    saturday: 0.7
-    sunday-or-holiday: 0.55
+    holiday: 0.7
   # 2026년 공휴일, 매년 같은 달력을 반복한다
   holidays:
     # 법정 공휴일 + 대체 공휴일 + 선거일, 22일
