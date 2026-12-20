@@ -1,5 +1,6 @@
 package com.sotabucks.transport_game.map.config;
 
+import com.sotabucks.transport_game.map.domain.GeoPoint;
 import jakarta.validation.Path;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
