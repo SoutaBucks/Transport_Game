@@ -80,3 +80,13 @@ line:
   default-service-hours:
     first-departure: "05:30"
     last-departure: "00:30"
+
+map:
+  overpass-url: https://overpass-api.de/api/interpreter
+  # 받은 지구 데이터를 저장하는 폴더. 한 번 받은 지구는 다시 받지 않는다
+  cache-directory: data/districts
+  # shortcut: 지구를 고르기 전까지 쓰는 시작 위치
+  start-lcoation:
+    latitude: 35.1577
+    longitude: 129.0597
+
