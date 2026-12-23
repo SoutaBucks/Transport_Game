@@ -3,7 +3,7 @@ package com.sotabucks.transport_game.map.domain;
 /**
  * 지구 ID. 웹 지도 표준 타일(슬리피 맵, 줌 14)의 타일 번호다
  */
-public record Tileld(int x, int y) {
+public record TileId(int x, int y) {
 
   /** 지구 타일의 줌 레벨 */
   public static final int ZOOM = 14;
@@ -12,10 +12,10 @@ public record Tileld(int x, int y) {
   private static final int TILES_PER_AXIS = 1 << ZOOM;
 
   /** point가 들어 있는 지구 */
-  public static Tileld contating(GeoPoint point) {
+  public static TileId contating(GeoPoint point) {
     final int x = (int) Math.floor(convertLongitudeToTileX(point.longitude()));
     final int y = (int) Math.floor(convertLatitudeToTileY(point.latitude()));
-    return new Tileld(x, y);
+    return new TileId(x, y);
   }
 
   /** 북서쪽 꼭짓점 */
