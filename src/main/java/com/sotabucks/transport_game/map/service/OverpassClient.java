@@ -2,6 +2,7 @@ package com.sotabucks.transport_game.map.service;
 
 import com.sotabucks.transport_game.map.config.MapProperties;
 import com.sotabucks.transport_game.map.domain.GeoPoint;
+import com.sotabucks.transport_game.map.domain.OsmData;
 import com.sotabucks.transport_game.map.domain.TileId;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
