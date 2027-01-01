@@ -245,7 +245,7 @@ public class RoadGraphBuilder {
     final boolean isRoundabout = way.hasTag("junction", "roundabout") && !way.hasTag("oneway", "no");
     if (isOneway || isRoundabout)
       return TravelDirection.FORWARD;
-    return TravelDirection.BOTH
+    return TravelDirection.BOTH;
   }
 
   /**
